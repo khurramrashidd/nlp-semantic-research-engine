@@ -1,3 +1,16 @@
+> **This notebook has grown into PaperGalaxy.**
+> PaperGalaxy is a free Streamlit app by [Ibtidaa Tech](https://ibtidaatech.com) that maps any research topic from
+> arXiv, OpenAlex, Semantic Scholar, PubMed, Europe PMC, Crossref, DOAJ and CORE (or your own PDFs / BibTeX) with the
+> same MiniLM + UMAP + K-means idea, plus semantic search, trends, research gaps, Q&A with citations, a literature
+> review writer and an MCP server, in English, Hindi and Urdu.
+>
+> - Live app: https://papergalaxy.streamlit.app
+> - New repository: https://github.com/khurramrashidd/PaperGalaxy
+>
+> This repository keeps the original Colab notebook and is no longer updated.
+
+---
+
 # 🌌 NLP Semantic Landscape Engine: UMAP & Transformer Clustering
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
